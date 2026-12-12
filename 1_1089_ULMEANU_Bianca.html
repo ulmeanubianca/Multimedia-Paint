@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Program de desenare</title>
+  <link rel="stylesheet" href="1_1089_ULMEANU_Bianca.css">
+</head>
+<body>
+  <header>
+    <h1>Program de desenare</h1>
+  </header>
+
+  <main>
+    <section id="instrumente">
+      <fieldset>  <!-- ce e fieldset si legend!!!!!!!!!!!!!!!!!-->
+
+
+        <legend>Instrument</legend>
+        <label><input type="radio" name="instrument" value="elipsa" checked> Elipsă</label>
+        <label><input type="radio" name="instrument" value="dreptunghi"> Dreptunghi</label>
+        <label><input type="radio" name="instrument" value="linie"> Linie</label>
+      </fieldset>
+
+      <label for="culoare">Culoare:</label>
+      <input type="color" id="culoare" value="#000000">
+
+      <label for="grosime">Grosime:</label>
+      <input type="range" id="grosime" min="1" max="20" value="3">
+
+      <label for="fundal">Fundal:</label>
+      <input type="color" id="fundal" value="#ffffff">
+
+      <button id="btnPng">Export PNG</button>
+      <button id="btnSvg">Export SVG</button>
+    </section>
+
+    <section id="zonaDesen">
+      <canvas id="canvas" width="700" height="450"></canvas>
+    </section>
+
+    <aside id="panou"> <!--CE E ASIDE !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!--> 
+      <h2>Figuri</h2>
+      <table>
+        <thead>
+          <tr><th>#</th><th>Tip</th><th>x</th><th>y</th><th>w</th><th>h</th><th></th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <h2>Proprietăți figură</h2>
+      <div id="proprietati">
+        <label>x: <input type="number" id="propX"></label>
+        <label>y: <input type="number" id="propY"></label>
+        <label>w: <input type="number" id="propW"></label>
+        <label>h: <input type="number" id="propH"></label>
+      </div>
+      <button id="btnSterge">Sterge figura selectata</button>
+    </aside>
+  </main>
+
+  <script src="1_1089_ULMEANU_Bianca.js"></script>
+</body>
+</html>

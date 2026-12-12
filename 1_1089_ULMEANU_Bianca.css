@@ -1,0 +1,70 @@
+/* Aspect general */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f0f0f0;
+}
+
+header {
+  background: #2c3e50;
+  color: white;
+  padding: 10px 20px;
+}
+
+h1, h2 { margin: 0 0 8px 0; }
+
+/* Layout pe două coloane: desen + panou lateral */
+main {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 15px;
+  padding: 15px;
+}
+
+/* Bara de instrumente ocupă ambele coloane */
+#instrumente {
+  grid-column: 1 / 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+#instrumente fieldset { border: 1px solid #ccc; }
+
+/* Canvasul: dimensiunea se setează din atributele HTML, nu din CSS */
+canvas {
+  background: white;
+  border: 1px solid #888;
+  cursor: crosshair;
+}
+
+/* Panoul lateral */
+#panou {
+    background: white;
+    padding: 10px;
+    border-radius: 6px;
+    
+}
+
+table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+th, td { border: 1px solid #ccc; padding: 4px; text-align: center; }
+tbody tr { cursor: pointer; }
+tbody tr.selectat { background: #cfe8ff; }
+
+#proprietati {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+#proprietati input { width: 70px; }
+
+/* Ecrane înguste: o singură coloană */
+@media (max-width: 900px) {
+  main { grid-template-columns: 1fr; }
+  #instrumente { grid-column: 1; }
+}
